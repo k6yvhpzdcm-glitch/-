@@ -1,0 +1,47 @@
+#задание 1 очистка и регистр
+text= " Хихи Хаха " .strip()
+print(text) 
+print(text.upper())
+print(text.lower())
+
+#задание 2 индексы и срезы
+word="Программа"
+print(word[0])
+print(word[-1])
+print(word[:3])
+print(word[::-1])
+
+#задание 3 сплит и джоин
+parts= "Олейник Полина Евгеньевна" .split()
+for part in parts:
+    print(part)
+print("|".join(parts))
+    
+#задание 4 каталог товаров
+prices = {"яблоко": 80, "груша": 120}
+prices["слива"] = 150
+prices["яблоко"] = 90
+del prices["груша"]
+print(prices)
+print(len(prices))
+
+#задание 5 профиль студента
+student = {"name": "полина", "group": "1-кпд-1"}
+print(student["name"])
+print(student.get("age", "не указан"))
+print("group" in student)
+
+#задание 6 успешные результаты
+scores = {"соня: 85, "эльмир": 54, "ярик": 91}
+for name, score in scores.items():
+    if score >= 60:
+        print(f"{name} — {score}")
+
+#задание 7 частоты городов
+counts = {}
+for city in "питер волгоград питер".split():
+    counts[city] = counts.get(city, 0) + 1
+for city, count in counts.items():
+    print(city, count)
+
+
